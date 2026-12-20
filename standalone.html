@@ -344,6 +344,8 @@ details li { margin: 8px 0; }
 .timeline-row strong { font-size: 17px; }
 .timeline-row span { color: var(--muted); }
 .timeline-row.ai-row { grid-template-columns: 260px 1fr; align-items: start; }
+.cert-link { color: var(--accent); border-bottom: 1px solid rgba(183,243,107,.35); transition: .2s ease; }
+.cert-link:hover { border-bottom-color: var(--accent); }
 
 .closing {
   margin-top: 60px;
@@ -440,6 +442,7 @@ details li { margin: 8px 0; }
   .metrics, .experience-list, .experience-card, .stack-grid, .timeline, .timeline-row { border-color: #ddd; }
   .impact { background: none; border-color: #ddd; }
   .impact span { color: #444; }
+  .cert-link { color: #111; border-bottom-color: #999; }
   .print-contact { display: block; margin: 14px 0 0; color: #111; font-size: 13px; }
   .section { padding: 36px 0; }
   .reveal { opacity: 1; transform: none; }
@@ -740,6 +743,10 @@ details li { margin: 8px 0; }
         <div class="timeline-row ai-row">
           <strong>AI infrastructure</strong>
           <span>MCP servers wiring database, Grafana and GitHub into Claude Code, so agents work against production context instead of guesses.</span>
+        </div>
+        <div class="timeline-row ai-row">
+          <strong>Certified</strong>
+          <span><a class="cert-link" href="https://www.credly.com/badges/510810ec-6ff1-44f4-b125-606f4f35605e" target="_blank" rel="noopener">Claude Certified Developer – Foundations</a> · Anthropic, 2026. Building, integrating, and shipping production apps and agents with the Claude API, Claude Code, custom tools, and MCP servers.</span>
         </div>
       </div>
     </section>
