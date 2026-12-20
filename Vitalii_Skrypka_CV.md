@@ -14,6 +14,11 @@ Senior Software Developer with 7+ years of commercial experience in web developm
 **Master degree in Computer Engineering, 2020**  
 Kharkiv National University of Radio Electronics — Kharkiv, Ukraine
 
+## Certifications
+
+**[Claude Certified Developer – Foundations](https://www.credly.com/badges/510810ec-6ff1-44f4-b125-606f4f35605e)** — Anthropic, November 2026  
+Building, integrating, and shipping production applications and agents on Claude using the Claude API, Claude Code, custom tools, and MCP servers.
+
 ## Project Experience
 
 ### Senior Full Stack Developer — Finloo
